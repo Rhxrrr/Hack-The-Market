@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+yfinance
+google-generativeai
+dotenv
